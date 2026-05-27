@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>魅力校园集锦</title>
+    <style>
+        html,body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #eef5fc;
+            font-family: "宋体", SimSun, serif;
+            padding: 40px 15px;
+        }
+        .main-heading{
+            text-align: center;
+            font-size: 34px;
+            color: #1f4068;
+            letter-spacing: 2px;
+            margin-bottom: 50px;
+        }
+        .carousel-container{
+            width: 1300px;
+            margin: 35px auto;
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(30, 60, 100, 0.12);
+        }
+        .section-title{
+            font-size: 22px;
+            color: #2d3436;
+            margin-bottom: 18px;
+            padding-left: 28px;
+            position: relative;
+        }
+        .section-title::before{
+            display: inline-block;
+            content: "";
+            width: 12px;
+            height: 12px;
+            background-color: #0984e3;
+            position: absolute;
+            left: 0;
+            top: 8px;
+            border-radius: 2px;
+        }
+        .img-view{
+            width: 100%;
+            height: 570px;
+            overflow: hidden;
+            border-radius: 8px;
+            border: 1px solid #e8e8e8;
+        }
+        .img-group{
+            height: 100%;
+            display: -webkit-box;
+            display: flex;
+            transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .img-group img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            flex: none;
+        }
+        .copyright{
+            text-align: center;
+            margin-top: 80px;
+            font-size: 14px;
+            color: #747474;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="main-heading">魅力校园集锦</h1>
+
+    <div class="carousel-container">
+        <h2 class="section-title">校园楼宇风貌📖</h2>
+        <div class="img-view" id="slideBox1">
+            <div class="img-group">
+                <img src="1.jpg" alt="校园建筑">
+                <img src="2.jpg" alt="校园建筑">
+                <img src="3.jpg" alt="校园建筑">
+                <img src="4.jpg" alt="校园建筑">
+                <img src="5.jpg" alt="校园建筑">
+            </div>
+        </div>
+    </div>
+
+    <div class="carousel-container">
+        <h2 class="section-title">校园风光景致🌿</h2>
+        <div class="img-view" id="slideBox2">
+            <div class="img-group">
+                <img src="6.jpg" alt="校园风景">
+                <img src="7.jpg" alt="校园风景">
+                <img src="8.jpg" alt="校园风景">
+                <img src="9.jpg" alt="校园风景">
+                <img src="10.jpg" alt="校园风景">
+            </div>
+        </div>
+    </div>
+
+    <div class="carousel-container">
+        <h2 class="section-title">课外趣味时光🎐</h2>
+        <div class="img-view" id="slideBox3">
+            <div class="img-group">
+                <img src="11.jpg" alt="课余生活">
+                <img src="12.jpg" alt="课余生活">
+                <img src="13.jpg" alt="课余生活">
+                <img src="14.jpg" alt="课余生活">
+                <img src="15.jpg" alt="课余生活">
+            </div>
+        </div>
+    </div>
+
+    <div class="copyright">版权所有 © 202405851123 杨明</div>
+
+    <script src="lab10-107.js"></script>
+</body>
+</html>
